@@ -1,0 +1,2 @@
+# Azizjonnasimjonov
+Mening sayitim 
